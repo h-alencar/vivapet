@@ -1,13 +1,11 @@
 "use client"
 
+import "./Header.css"
 import Link from "next/link";
 
 export default function Header(){
     return (
         <header className="header">
-
-
-
 
             <div className="header-container">
 
@@ -19,11 +17,11 @@ export default function Header(){
                 <nav className="menu"> 
 
                     <div className="menu-item"> 
-                        <span> cuidadores </span>
+                        <span> Animais </span>
 
                         <div className="submenu">
-                            <link href="/animais/cadastrar"> Cadastrar animal </link>
-                            <link href="/animais/necessidades"> Cadastrar necessidade do animal </link>
+                            <Link href="/animais/cadastrar"> Cadastrar animal </Link>
+                            <Link href="/animais/necessidades"> Cadastrar necessidade do animal </Link>
                         </div>
 
                     </div>
@@ -33,8 +31,8 @@ export default function Header(){
                         <span> Cuidadores </span>
 
                         <div className="submenu">
-                            <link href="/cuidadores/cadastrar"> Cadastrar cuidador </link>
-                            <link href="/cuidadores/vincular"> Vincular cuidador </link>
+                            <Link href="/cuidadores/cadastrar"> Cadastrar cuidador </Link>
+                            <Link href="/cuidadores/vincular"> Vincular cuidador </Link>
                         </div>
 
                     </div>
@@ -43,8 +41,8 @@ export default function Header(){
                         <span> Suprimentos </span>
 
                         <div className="submenu">
-                            <link href="/suprimentos/cadastrar"> Cadastrar suprimento </link>
-                            <link href="/suprimentos/checar"> Checar suprimento  </link>
+                            <Link href="/suprimentos/cadastrar"> Cadastrar suprimento </Link>
+                            <Link href="/suprimentos/checar"> Checar suprimento  </Link>
                         </div>
 
                     </div>
@@ -53,10 +51,9 @@ export default function Header(){
                 </nav>
 
                 <div className="donations">
-                    <link href="/doacoes"> Doações </link>
+                    <Link href="/doacoes"> Doações </Link>
                 </div>
-
-
+                
 
             </div>
 
