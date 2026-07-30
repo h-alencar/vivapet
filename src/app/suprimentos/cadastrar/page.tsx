@@ -1,5 +1,7 @@
 export default function Cadastrar(){
     return(
-        <h1> Cadastrar suprimento </h1>
+        <div>
+            <h1>Cadastrar novos suprimentos</h1>
+        </div>
     )
 }

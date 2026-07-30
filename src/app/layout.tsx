@@ -1,27 +1,52 @@
-import Header from "@/components/Header/Header";
+import Header from "@/components/Header/Header"
+import "./globals.css"
+import Footer from "@/components/Footer/Footer";
+
+
 
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  return (
-
+  return(
     <html lang="pt-BR">
-      
+
       <body>
 
-        <Header />
+        <Header/>
 
         {children}
-
+        
+        <Footer/>
+      
       </body>
+
     </html>
+
   )
 }
 
 
-/*import type { Metadata } from "next";
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -55,3 +80,4 @@ export default function RootLayout({
   );
 }
 */
+

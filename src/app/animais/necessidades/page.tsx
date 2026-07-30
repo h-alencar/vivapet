@@ -1,5 +1,7 @@
-export default function Necessidade(){
+export default function Necessidades(){
     return(
-        <h1> Cadastrar necessidade do animal </h1>
+        <div>
+            <h1>Cadastrar necessidades do animal</h1>
+        </div>
     )
 }

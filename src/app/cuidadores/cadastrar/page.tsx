@@ -1,8 +1,7 @@
 export default function Cadastrar(){
-
     return(
         <div>
-            <h1> Cadastrar cuidador </h1>
+            <h1>Cadastrar novo cuidador</h1>
         </div>
     )
 }

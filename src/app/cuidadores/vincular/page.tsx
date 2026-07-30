@@ -1,5 +1,7 @@
 export default function Vincular(){
-    return (
-        <h1> Vincular cuidador </h1>
+    return(
+        <div>
+            <h1>Vincular cuidador</h1>
+        </div>
     )
 }
