@@ -66,7 +66,7 @@ export class Animal {
     }
 
 
-
+    // SETs:
     public set nome(nome: string) {
         this._nome = nome;
     }
